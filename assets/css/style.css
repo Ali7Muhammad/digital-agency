@@ -1,0 +1,257 @@
+:root {
+    --da-white: #FFFFFF;
+    --da-light: #F6F6F6;
+    --da-dark: #272D38;
+    --da-btn: #8EADD5;
+    --da-glow: #8EADD53D;
+    --da-gray: #667085;
+    --font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-image: radial-gradient(ellipse 900px 520px at 0% 0%, var(--da-glow) 0%, rgba(228, 235, 245, 0) 100%);
+    background-repeat: no-repeat;
+}
+
+.da-brand {
+    font-family: var(--font-family);
+    font-size: 20px;
+    color: var(--da-dark);
+    text-transform: uppercase;
+}
+
+.da-list-item .nav-link {
+    font-size: 18px;
+    font-family: var(--font-family);
+    color: var(--da-dark);
+    line-height: 27.5px;
+}
+
+.da-toggler {
+    width: 24px;
+    height: 24px;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.da-title {
+    font-family: var(--font-family);
+    color: var(--da-dark);
+    font-size: 64px;
+    max-width: 540px;
+}
+
+.da-text {
+    font-family: var(--font-family);
+    color: var(--da-dark);
+    font-size: 18px;
+    line-height: 27.5px;
+    max-width: 500px;
+}
+
+.da-btn,
+.support-btn {
+    width: 167px;
+    height: 48px;
+    border: none !important;
+    background: var(--da-btn) !important;
+    color: var(--da-white);
+    font-size: 14px;
+}
+
+.da-illustration {
+    margin-top: 6.7%;
+}
+
+.logo-container {
+    margin: 10% 0 9% 0;
+}
+
+.logo-container>p {
+    font-family: var(--font-family);
+    font-size: 16px;
+    color: var(--da-gray);
+}
+
+.company-logos {
+    max-width: 915px;
+    background-color: var(--da-glow);
+}
+
+.branding-content h1,
+.development-content h1 {
+    font-family: var(--font-family);
+    font-size: 48px;
+    color: var(--da-dark);
+    max-width: 436px;
+}
+
+.branding-content p,
+.development-content p {
+    font-family: var(--font-family);
+    color: var(--da-gray);
+    font-size: 16px;
+    max-width: 392px;
+}
+
+.branding-arrow span,
+.development-arrow span {
+    display: inline-block;
+    font-size: 30px;
+    color: var(--da-dark);
+}
+
+.services-section {
+    background-image: radial-gradient(ellipse 450px 450px at 100% 50%,
+            var(--da-glow) 0%,
+            rgba(228, 235, 245, 0) 100%);
+    background-repeat: no-repeat;
+}
+
+.small {
+    font-family: var(--font-family);
+    color: var(--da-gray);
+    font-size: 16px;
+    letter-spacing: 27.5px;
+}
+
+.testimonials-container h1 {
+    font-family: var(--font-family);
+    font-size: 48px;
+    color: var(--da-dark);
+    max-width: 436px;
+}
+
+.avatar-name {
+    font-family: var(--font-family);
+    font-size: 18px;
+    color: var(--da-dark);
+}
+
+.paragraph {
+    font-family: var(--font-family);
+    font-size: 14px;
+    max-width: 281px;
+    margin: 0 auto;
+    color: var(--da-dark);
+    line-height: 130%;
+}
+
+.carousel-indicators button {
+    width: 8px !important;
+    height: 8px !important;
+}
+
+.carousel-indicators button.active {
+    background-color: var(--da-btn);
+    width: 12px !important;
+    height: 12px !important;
+}
+
+.support-box {
+    width: fit-content;
+    max-width: 100%;
+    padding: 16px;
+    gap: 30px;
+}
+
+.support-title {
+    font-family: var(--font-family);
+    font-size: 48px;
+    color: var(--da-dark);
+    max-width: 361px;
+}
+
+.support-text {
+    font-family: var(--font-family);
+    font-size: 16px;
+    line-height: 27.5px;
+    color: var(--da-dark);
+    max-width: 360px;
+}
+
+.footer-description {
+    font-family: var(--font-family);
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--da-gray);
+    max-width: 190px;
+}
+
+.footer-heading {
+    font-family: var(--font-family);
+    font-size: 18px;
+    line-height: 27.5px;
+    color: var(--da-dark);
+}
+
+.footer-link {
+    font-family: var(--font-family);
+    font-size: 16px;
+    color: var(--da-gray);
+}
+
+.footer-copyright {
+    font-family: var(--font-family);
+    font-size: 14px;
+    color: var(--da-gray);
+}
+
+@media (max-width: 992px) {
+    .da-brand {
+        font-size: 14px;
+        font-weight: 700;
+        text-transform: capitalize;
+    }
+
+    .da-title {
+        font-size: 40px;
+        max-width: 378px;
+        margin-top: 22%;
+    }
+
+    .da-text {
+        font-size: 16px;
+        max-width: 378px;
+    }
+
+    .da-btn {
+        width: 140px;
+        height: 35px;
+    }
+
+    .da-illustration {
+        width: 358px;
+    }
+
+    .branding-content h1,
+    .development-content h1 {
+        font-size: 32px;
+        max-width: 380px;
+    }
+
+    .branding-content p,
+    .development-content p {
+        font-size: 14px;
+        max-width: 380px;
+    }
+
+    .branding-image,
+    .development-image {
+        width: 375px;
+    }
+
+    .small {
+        font-size: 12px;
+    }
+
+    .testimonials-container h1 {
+        font-size: 32px;
+        max-width: 375px;
+    }
+
+    .support-title {
+        font-size: 32px;
+        max-width: 270px;
+    }
+}
